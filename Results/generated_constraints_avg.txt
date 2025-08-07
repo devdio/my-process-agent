@@ -1,0 +1,4 @@
+heater_h101_temperature  : [684.60, 804.60]
+flash_f101_temperature   : [416.00, 494.00]
+flash_f102_temperature   : [338.00, 390.00]
+flash_f102_δpressure     : [-240000.00, -32000.00]

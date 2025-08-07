@@ -1,0 +1,15 @@
+# IDAES Process Simulation Framework
+idaes-pse==2.8.0
+
+# AutoGen Multi-Agent Framework
+autogen-agentchat
+autogen-core
+autogen-ext
+
+# OpenAI and LLM Dependencies
+openai
+tiktoken
+
+# Data Processing
+pandas==2.2.3
+pyyaml==6.0.2

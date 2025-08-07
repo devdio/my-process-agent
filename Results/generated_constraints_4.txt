@@ -1,0 +1,4 @@
+Heater H101 Temperature: [600 K, 750 K]
+Flash F101 Temperature: [550 K, 650 K]
+Flash F102 Temperature: [320 K, 400 K]
+Flash F102 ΔPressure: [-240000 Pa, -10000 Pa]
